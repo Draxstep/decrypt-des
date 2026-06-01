@@ -1,0 +1,8 @@
+salt,target_hash,alphabet_name,length,password,attempts,elapsed_seconds,candidates_per_second,found,expected_password,notes
+ok,ok/gej3.yEFeI,Alfabeto 1,3,sol,12544,9.469107,1324.73,True,sol,
+Aa,Aa40nuCvdYzJA,Alfabeto 2,3,TiC,122125,89.208308,1368.99,True,TiC,El Alfabeto 2 del profesor incluía minúsculas y mayúsculas.
+k+,k+FCC/vC42ryg,Alfabeto 3,3,ERROR DE FORMATO,0,0.0,0.0,False,,Fallo en backend: Error al generar el hash con passlib: invalid characters in des_crypt salt
+2K,2K8b.xipQrzNg,Alfabeto 4,3,14#,408706,301.574327,1355.24,True,14#,
+ko,kot8Y1NRfX2.w,Alfabeto 1,4,alex,7564,5.565686,1359.04,True,alex,
+4a,4aibIYop66j9w,Alfabeto 1,5,peace,3726169,1961.479111,1899.67,True,peace,
+UP,UPUKXy9WwFGYI,Alfabeto 2,4,UPTC,5737553,1189.623279,4823.0,True,UPTC,

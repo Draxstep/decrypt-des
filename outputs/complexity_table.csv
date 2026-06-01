@@ -1,0 +1,4 @@
+length,alphabet_name,alphabet_size,combinations,measured_seconds,estimated_seconds_len6
+2,Alfabeto 1,26,676,0.494978,
+4,Alfabeto 1,26,456976,342.483871,
+6,Alfabeto 1,26,308915776,,224934.294568
