@@ -36,7 +36,3 @@ python -m src.main --batch --out-dir outputs
 ```bash
 python -m src.main --benchmark --out-dir outputs
 ```
-
-## Observación técnica
-
-El entorno de esta conversación no expone `crypt` como módulo Python, por lo que la implementación usa `libcrypt` vía `ctypes`, que es el equivalente funcional disponible en Linux para reproducir el algoritmo Unix `crypt(3)` con sal de 2 caracteres.
